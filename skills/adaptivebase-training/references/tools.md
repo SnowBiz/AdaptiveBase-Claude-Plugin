@@ -2389,6 +2389,15 @@ Read programs, adaptations or reusable templates; update supported profile field
                       "notes": {
                         "type": "string",
                         "maxLength": 500
+                      },
+                      "templateId": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                      },
+                      "structureVersion": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0,
+                        "maximum": 1000
                       }
                     },
                     "required": [
@@ -2746,6 +2755,15 @@ Read programs, adaptations or reusable templates; update supported profile field
                       "notes": {
                         "type": "string",
                         "maxLength": 500
+                      },
+                      "templateId": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                      },
+                      "structureVersion": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0,
+                        "maximum": 1000
                       }
                     },
                     "required": [
@@ -3103,6 +3121,15 @@ Read programs, adaptations or reusable templates; update supported profile field
                   "notes": {
                     "type": "string",
                     "maxLength": 500
+                  },
+                  "templateId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                  },
+                  "structureVersion": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0,
+                    "maximum": 1000
                   }
                 },
                 "required": [
@@ -3559,6 +3586,15 @@ Send a program proposal for a consenting client to approve in the portal, or rec
                       "notes": {
                         "type": "string",
                         "maxLength": 500
+                      },
+                      "templateId": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                      },
+                      "structureVersion": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0,
+                        "maximum": 1000
                       }
                     },
                     "required": [
