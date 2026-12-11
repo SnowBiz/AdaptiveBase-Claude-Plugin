@@ -89,8 +89,16 @@ Read performed sets for a canonical exercise ID; weights are pounds and unknown 
   "type": "object",
   "properties": {
     "exerciseId": {
-      "type": "string",
-      "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+        },
+        {
+          "type": "string",
+          "pattern": "^custom:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        }
+      ]
     },
     "limit": {
       "type": "integer",
