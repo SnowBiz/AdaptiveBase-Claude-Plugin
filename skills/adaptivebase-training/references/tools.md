@@ -96,6 +96,22 @@ Read performed sets for a canonical exercise ID; weights are pounds and unknown 
       "type": "integer",
       "minimum": 1,
       "maximum": 100
+    },
+    "view": {
+      "type": "string",
+      "enum": [
+        "history",
+        "progression"
+      ]
+    },
+    "range": {
+      "type": "string",
+      "enum": [
+        "4w",
+        "8w",
+        "12w",
+        "26w"
+      ]
     }
   },
   "required": [
