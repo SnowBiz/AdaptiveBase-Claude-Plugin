@@ -1738,16 +1738,7 @@ Record observed sleep/health with source provenance, subjective daily recovery, 
                 ]
               }
             },
-            "cyclePhase": {
-              "type": "string",
-              "enum": [
-                "MENSTRUAL",
-                "FOLLICULAR",
-                "OVULATORY",
-                "LUTEAL",
-                "UNKNOWN"
-              ]
-            }
+            "cyclePhase": {}
           },
           "required": [
             "date",
